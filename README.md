@@ -58,16 +58,17 @@
 
 ---
 
-### 🤖 HealthBot — Healthcare Information Chatbot
-> Python, Flask, REST API, JavaScript
+### 📄 Knowly AI: RAG Document Assistant 
 
--	Built a rule-based health Q&A chatbot with a keyword-matching engine covering 41 health topics (first aid, chronic conditions, mental health, nutrition).
--	Developed a Flask REST API with input validation, error handling and logging, served via Gunicorn.
--	Created a responsive JavaScript frontend and deployed the backend on Render.
+> Python, Streamlit, Gemini API, FAISS
 
+-	Built a document-chat application that answers questions over PDF, DOCX, TXT, and Markdown files using a RAG pipeline.
+- Implemented Sentence Transformers and FAISS for semantic search, with full-context chat for a selected document and retrieval across multiple
+documents.
+- Integrated Gemini for grounded answers, PyMuPDF for extraction, and Tesseract OCR for scanned PDFs; added session-isolated document
+libraries.
 
-[![Repository](https://img.shields.io/badge/Repository-000000?style=for-the-badge&logo=Github&logoColor=white)](https://github.com/Anshuu7781/Healthbot-Healthcare-Chatbot)
-
+[![Repository](https://img.shields.io/badge/Repository-000000?style=for-the-badge&logo=Github&logoColor=white)](https://github.com/Anshuu7781/knowly-ai)
 
 ---
 
@@ -79,6 +80,18 @@
 -	Delivered an interactive Power BI dashboard with region/category filters, turning forecasts into stakeholder-ready insights.
 
 [![Repository](https://img.shields.io/badge/Repository-000000?style=for-the-badge&logo=Github&logoColor=white)](https://github.com/Anshuu7781/AI-Sales-Forecasting-Dashboard)
+
+---
+
+### 🤖 HealthBot — Healthcare Information Chatbot
+> Python, Flask, REST API, JavaScript
+
+-	Built a rule-based health Q&A chatbot with a keyword-matching engine covering 41 health topics (first aid, chronic conditions, mental health, nutrition).
+-	Developed a Flask REST API with input validation, error handling and logging, served via Gunicorn.
+-	Created a responsive JavaScript frontend and deployed the backend on Render.
+
+
+[![Repository](https://img.shields.io/badge/Repository-000000?style=for-the-badge&logo=Github&logoColor=white)](https://github.com/Anshuu7781/Healthbot-Healthcare-Chatbot)
 
 ---
 
